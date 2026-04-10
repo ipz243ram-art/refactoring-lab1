@@ -168,7 +168,7 @@ private const float JUMP_STRENGTH = -0.170f;
             graphics.DrawImage(wall2.wallImg, wall2.x, wall2.y, wall2.sizeX, wall2.sizeY);
         }
 
-        private void button1_Click(object sender, EventArgs e)
+        private void JumpButton_Click(object sender, EventArgs e)
         {
             if (bird.isAlive)
             {
