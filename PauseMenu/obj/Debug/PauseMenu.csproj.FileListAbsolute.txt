@@ -1,0 +1,5 @@
+C:\Users\frykt\source\repos\Flappy bird\PauseMenu\obj\Debug\PauseMenu.csproj.AssemblyReference.cache
+C:\Users\frykt\source\repos\Flappy bird\PauseMenu\obj\Debug\Flappy_bird.PauseMenu.resources
+C:\Users\frykt\source\repos\Flappy bird\PauseMenu\obj\Debug\PauseMenu.Properties.Resources.resources
+C:\Users\frykt\source\repos\Flappy bird\PauseMenu\obj\Debug\PauseMenu.csproj.GenerateResource.cache
+C:\Users\frykt\source\repos\Flappy bird\PauseMenu\obj\Debug\PauseMenu.csproj.CoreCompileInputs.cache

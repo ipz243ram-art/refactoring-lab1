@@ -1,0 +1,5 @@
+C:\Users\frykt\source\repos\Flappy bird\MenuForm\obj\Debug\MenuForm.csproj.AssemblyReference.cache
+C:\Users\frykt\source\repos\Flappy bird\MenuForm\obj\Debug\Flappy_bird.MenuForm.resources
+C:\Users\frykt\source\repos\Flappy bird\MenuForm\obj\Debug\MenuForm.Properties.Resources.resources
+C:\Users\frykt\source\repos\Flappy bird\MenuForm\obj\Debug\MenuForm.csproj.GenerateResource.cache
+C:\Users\frykt\source\repos\Flappy bird\MenuForm\obj\Debug\MenuForm.csproj.CoreCompileInputs.cache
