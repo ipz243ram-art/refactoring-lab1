@@ -15,7 +15,7 @@ namespace Flappy_bird
 
         public player(int x, int y)
         {
-            birdImg = new Bitmap("C:\\Users\\frykt\\source\\repos\\Flappybird\\image\\bird.png");
+           birdImg = new Bitmap("image/bird.png");
             this.x = x;
             this.y = y;
             size = 50;
