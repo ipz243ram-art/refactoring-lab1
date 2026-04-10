@@ -6,6 +6,8 @@ namespace Flappy_bird
 {
     public partial class Form1 : Form
     {
+    private const int GROUND_LEVEL = 600;
+private const float JUMP_STRENGTH = -0.170f;
         player bird;
         TheWall wall1;
         TheWall wall2;
@@ -75,7 +77,7 @@ namespace Flappy_bird
 
         private void update(object sender, EventArgs e)
         {
-            if (bird.y > 600 || Collide(bird, wall1) || Collide(bird, wall2))
+            if (bird.y > GROUND_LEVEL || Collide(bird, wall1) || Collide(bird, wall2))
             {
                 bird.isAlive = false;
                 timer1.Stop();
@@ -171,7 +173,7 @@ namespace Flappy_bird
             if (bird.isAlive)
             {
                 gravity = 0;
-                bird.gravityValue = -0.170f;
+                bird.gravityValue = JUMP_STRENGTH;
             }
         }
     }
