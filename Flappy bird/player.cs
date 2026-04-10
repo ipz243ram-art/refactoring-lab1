@@ -3,7 +3,7 @@
 namespace Flappy_bird
 {
 
-    public class player
+    public class Player
     {
         public float x;
         public float y;
